@@ -1,0 +1,58 @@
+Excluded conflicting query-product pairs: 14
+clean 40 / 480
+clean 80 / 480
+clean 120 / 480
+clean 160 / 480
+clean 200 / 480
+clean 240 / 480
+clean 280 / 480
+clean 320 / 480
+clean 360 / 480
+clean 400 / 480
+clean 440 / 480
+clean 480 / 480
+noisy_catalog 40 / 480
+noisy_catalog 80 / 480
+noisy_catalog 120 / 480
+noisy_catalog 160 / 480
+noisy_catalog 200 / 480
+noisy_catalog 240 / 480
+noisy_catalog 280 / 480
+noisy_catalog 320 / 480
+noisy_catalog 360 / 480
+noisy_catalog 400 / 480
+noisy_catalog 440 / 480
+noisy_catalog 480 / 480
+{
+  "data_origin": "Wayfair WANDS local files, source authenticity depends on supplied files",
+  "source": "https://github.com/wayfair/WANDS",
+  "row_counts": {
+    "product.csv": 42994,
+    "query.csv": 480,
+    "label.csv": 233448
+  },
+  "sha256": {
+    "product.csv": "d993926254572e6eba96c8fd87cc549a17fb91ad3748308036eee4cf92b10ac6",
+    "query.csv": "63b61660560fecc33ec490804c7e2b81402ee3e7c31a9cbb5e03736639f68e95",
+    "label.csv": "c11fe81ad62f17f56f316b0ec9630ebe8fbe1393578cb0ca4f05c17253a180ef"
+  },
+  "products": 42994,
+  "queries": 480,
+  "unique_judgments": 231859,
+  "conflict_policy": "Identical duplicate labels collapsed; conflicting pairs excluded and treated as unjudged",
+  "label_counts": {
+    "exact": 25470,
+    "irrelevant": 60719,
+    "partial": 145670
+  },
+  "catalog_noise_products": 28613,
+  "logical_search_executions": 360840,
+  "physical_search_calls": 72204,
+  "cache_note": "identical method/input within query/scenario reused",
+  "sqlite": "3.46.1",
+  "python": "3.13.5",
+  "integrity": "ok",
+  "identity_and_negative_tests": "not scored: WANDS lacks verified SKU identity pairs and negative-query oracle",
+  "score": "equal mean of Jaccard and judged-pool F1; different from synthetic score",
+  "bootstrap": "paired query-level percentile bootstrap, 2000 resamples, descriptive unadjusted intervals"
+}

@@ -1,0 +1,15 @@
+query_id,product_id,labels
+0,31306,irrelevant|partial
+12,34349,exact|partial|partial
+24,696,exact|partial
+89,24413,exact|partial
+106,1990,partial|irrelevant
+243,5766,exact|partial
+246,38402,partial|irrelevant
+293,19210,partial|exact
+313,602,partial|irrelevant|irrelevant
+327,22268,exact|partial
+421,29138,exact|partial
+425,40107,partial|exact
+444,15033,partial|irrelevant
+258,2076,exact|partial

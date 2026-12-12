@@ -1,0 +1,45 @@
+test_end_to_end (test_adapter.TestAdapter.test_end_to_end) ... Excluded conflicting query-product pairs: 0
+ok
+test_optimized_equivalence (test_adapter.TestAdapter.test_optimized_equivalence) ... ok
+test_unjudged (test_adapter.TestAdapter.test_unjudged) ... ok
+test_ambiguity_and_exact (test_title_extension.TestTitle.test_ambiguity_and_exact) ... ok
+test_no_candidate (test_title_extension.TestTitle.test_no_candidate) ... ok
+test_unique_repair (test_title_extension.TestTitle.test_unique_repair) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.329s
+
+OK
+{
+  "data_origin": "TEST FIXTURE, NOT REAL WANDS",
+  "source": "https://github.com/wayfair/WANDS",
+  "row_counts": {
+    "product.csv": 5,
+    "query.csv": 2,
+    "label.csv": 5
+  },
+  "sha256": {
+    "product.csv": "78da16c5d5023e278904426873a152acfb61088ed97adc856aa05df7899bc6da",
+    "query.csv": "6efbfa9b784601828812eb45f5d764f73c8d23d6bf98486b179f2e4f84e84db7",
+    "label.csv": "2aa69fa20020f5d70d5d5a896f03cbbffc73d343744cd3029af2bbc00a9185f8"
+  },
+  "products": 5,
+  "queries": 2,
+  "unique_judgments": 5,
+  "conflict_policy": "Identical duplicate labels collapsed; conflicting pairs excluded and treated as unjudged",
+  "label_counts": {
+    "exact": 2,
+    "partial": 1,
+    "irrelevant": 2
+  },
+  "catalog_noise_products": 4,
+  "logical_search_executions": 1500,
+  "physical_search_calls": 324,
+  "cache_note": "identical method/input within query/scenario reused",
+  "sqlite": "3.46.1",
+  "python": "3.13.5",
+  "integrity": "ok",
+  "identity_and_negative_tests": "not scored: WANDS lacks verified SKU identity pairs and negative-query oracle",
+  "score": "equal mean of Jaccard and judged-pool F1; different from synthetic score",
+  "bootstrap": "paired query-level percentile bootstrap, 2000 resamples, descriptive unadjusted intervals"
+}

@@ -1,0 +1,12 @@
+{
+  "total_annotations": 233448,
+  "unique_pairs": 231873,
+  "duplicate_pairs": 1467,
+  "extra_duplicate_rows": 1575,
+  "conflicting_pairs": 14,
+  "usable_unique_pairs": 231859,
+  "queries_with_exact": 379,
+  "rows": 360840,
+  "followups": 332040,
+  "distinct_nontrivial_followups": 332040
+}

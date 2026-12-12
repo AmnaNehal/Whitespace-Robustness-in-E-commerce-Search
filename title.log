@@ -1,0 +1,32 @@
+Excluded conflicting query-product pairs: 14
+decision counts Counter({('normalize', 'normalize'): 6014, ('title_exact_first_greedy', 'no_title_candidate'): 4685, ('title_cwra', 'no_title_candidate'): 4685, ('title_exact_first_greedy', 'preserve_exact_title_phrase'): 1118, ('title_cwra', 'preserve_exact_title_phrase'): 1118, ('title_exact_first_greedy', 'unique_supported_title_phrase'): 122, ('title_cwra', 'unique_supported_title_phrase'): 122, ('title_exact_first_greedy', 'abstain_low_support'): 81, ('title_cwra', 'abstain_low_support'): 81, ('title_cwra', 'abstain_ambiguous_title_phrase'): 8, ('title_exact_first_greedy', 'greedy_title_candidate'): 7, ('title_exact_first_greedy', 'abstain_ambiguous_title_phrase'): 1})
+title extension clean complete
+title extension noisy_catalog complete
+{
+  "exploratory": true,
+  "logical_cases": 216504,
+  "new_physical_search_calls": 24,
+  "distinct_compact_keys": 116,
+  "ambiguous_compact_keys": 5,
+  "decision_counts": {
+    "normalize": {
+      "normalize": 6014
+    },
+    "title_exact_first_greedy": {
+      "preserve_exact_title_phrase": 1118,
+      "unique_supported_title_phrase": 122,
+      "abstain_low_support": 81,
+      "no_title_candidate": 4685,
+      "greedy_title_candidate": 7,
+      "abstain_ambiguous_title_phrase": 1
+    },
+    "title_cwra": {
+      "preserve_exact_title_phrase": 1118,
+      "unique_supported_title_phrase": 122,
+      "abstain_low_support": 81,
+      "no_title_candidate": 4685,
+      "abstain_ambiguous_title_phrase": 8
+    }
+  },
+  "note": "Title phrase index from original product names only; applies to noisy catalog as clean-reference metadata; no labels used; post-hoc extension, requires external validation."
+}
